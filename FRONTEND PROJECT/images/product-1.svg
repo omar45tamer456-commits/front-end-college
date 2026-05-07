@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+  <rect width="600" height="420" fill="#eef2f7"/>
+  <rect x="160" y="80" width="280" height="220" rx="24" fill="#d9e2ec"/>
+  <circle cx="300" cy="190" r="70" fill="#0d6efd" opacity="0.18"/>
+  <text x="300" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#334e68">Classic Watch</text>
+</svg>
